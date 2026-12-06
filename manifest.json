@@ -1,0 +1,31 @@
+{
+  "slug": "hubspot-deal-velocity-sla-breach-margin-guar",
+  "name": "HubSpot Deal Velocity SLA Breach & Margin Guard",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • RevOps Deal Velocity & Margin Protection",
+  "pitch_summary": "Automates real-time deal velocity risk scoring inside HubSpot CRM Cards, calculating discount-induced margin degradation and triggering automated Slack/WhatsApp escalation before high-value enterprise pipelines breach critical SLA windows.",
+  "price_display": "R$ 299,90/mês",
+  "actions": [
+    "calculate_deal_velocity_risk",
+    "audit_margin_degradation",
+    "trigger_sla_breach_escalation"
+  ],
+  "sample_payload": {
+    "deal_id": "HS_DEAL_99838211",
+    "pipeline_stage": "Contract Negotiation",
+    "days_in_stage": 28,
+    "target_sla_days": 14,
+    "discount_percentage": 22.5,
+    "gross_contract_value": 145000.0,
+    "projected_net_margin": 31.4,
+    "velocity_risk_score": 92,
+    "sla_breach_imminent": true
+  },
+  "scopes": [
+    "crm.objects.deals.read",
+    "crm.objects.deals.write",
+    "crm.objects.contacts.read",
+    "tickets"
+  ],
+  "payment_url": "https://buy.stripe.com/4gM7sNcwp09I9Sk7k79N211"
+}
